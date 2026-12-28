@@ -1,6 +1,6 @@
 # MD.AFRIDI — Portfolio
 
-Responsive personal portfolio built with HTML, CSS, and JavaScript. Includes the supplied portrait, downloadable CV, seven selected projects (including the Garipark capstone), three research projects, education, awards, and contact links. Content is based on the supplied AFRIDI-CV.docx. No build dependencies.
+Responsive personal portfolio built with HTML, CSS, and JavaScript. Includes the supplied portrait, downloadable CV, seven selected projects (including the Garipark capstone), three research projects, education, awards, and contact links. CV download links use the supplied AFRIDI-CV.pdf. No build dependencies.
 
 ## Preview
 Open index.html in a browser or use VS Code Live Server.
@@ -19,7 +19,7 @@ Alternatively, drag this folder into Netlify's manual deployment area. Include i
 - style.css: responsive layout and light teal design.
 - script.js: mobile navigation, project filtering, scroll progress.
 - assets/profile.png: the user's supplied replacement photo.
-- assets/AFRIDI-CV.docx: original CV download.
+- assets/AFRIDI-CV.pdf: supplied CV download.
 - netlify.toml: deployment settings and response headers.
 
 ## Verification
